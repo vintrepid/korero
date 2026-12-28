@@ -48,7 +48,7 @@ defmodule Korero.MixProject do
 
   defp deps do
     [
-      {:tag_ash, github: "vintrepid/tag_ash", ref: "49cfa9a79588178321ff261f55b012480c2bff8a"},
+      {:tag_ash, github: "vintrepid/tag_ash", ref: "31b33f85513a4f65b86591891a495c1ff5c1440b"},
       {:phoenix_live_view, ">= 1.2.13"},
       {:phoenix_html, ">= 4.4.0"},
       {:jason, ">= 1.4.5"},
