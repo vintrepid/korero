@@ -52,7 +52,7 @@
   "spitfire": {:hex, :spitfire, "0.5.0", "c590249c4c30eee417f119bbd93a6c0e175697948010163410165e0f03c63ac5", [:mix], [], "hexpm", "b7d0788ed806684dfa2baa374c810917763feae09cb4e55ff92b1926cab026cc"},
   "splode": {:hex, :splode, "0.3.3", "420917ee2373c5db8462417ea6faa8cbeb8deec7b18ae5dd2fa07c67f883f25a", [:mix], [], "hexpm", "3f98c7799ec8960f816b4ccc5cc6a5d2b72a20ad3f8fff9199fb530194ad9f50"},
   "stream_data": {:hex, :stream_data, "1.4.0", "026f929db613aabea6208012ae9b8970d3fd5f88b3bdf26831bc536f98c42036", [:mix], [], "hexpm", "2b0ee3a340dcce1c8cf6302a763ee757d1e01c54d6e16d9069062509d68b1dc9"},
-  "tag_ash": {:git, "https://github.com/vintrepid/tag_ash.git", "31b33f85513a4f65b86591891a495c1ff5c1440b", [ref: "31b33f85513a4f65b86591891a495c1ff5c1440b"]},
+  "tag_ash": {:git, "https://github.com/vintrepid/tag_ash.git", "0be4f9ebea5c067321834ad25a975576f4b3d04b", [ref: "0be4f9ebea5c067321834ad25a975576f4b3d04b"]},
   "telemetry": {:hex, :telemetry, "1.4.3", "d0333fa869361e6833d6ff8e806ff4d8553fe1332fcce0af86c7381951a1dc2f", [:rebar3], [], "hexpm", "17a63581cf2e832a238287f5fe6811e8ca1f333249f1376ad653164a3c4770d4"},
   "text_diff": {:hex, :text_diff, "0.1.0", "1caf3175e11a53a9a139bc9339bd607c47b9e376b073d4571c031913317fecaa", [:mix], [], "hexpm", "d1ffaaecab338e49357b6daa82e435f877e0649041ace7755583a0ea3362dbd7"},
   "websock": {:hex, :websock, "0.5.4", "52be7947723053313907f3405fa3dabf27ec1205893f6a1f2cfa94f11a62ad61", [:mix], [], "hexpm", "b448d8ccababb421a9757ac6b4e59a0acdd0952462cb7c0c1185f835b4d49bbe"},
